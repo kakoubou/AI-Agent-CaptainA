@@ -1,0 +1,17 @@
+llm:
+  model: qwen2.5-14b
+  base_url: http://localhost:8080/v1
+  temperature: 0.7
+  ctx_size: 4096
+  gpu_layers: 999
+
+agent:
+  max_iterations: 20
+  verbose: false   # true = print raw LLM output, tool calls and results each iteration (for debug)
+
+tools:
+  screenshot: true
+  browser: true
+  shell: true
+  file_ops: true
+  keyboard_mouse: true

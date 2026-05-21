@@ -1,0 +1,25 @@
+[project]
+name = "captaina"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "typer[all]>=0.12.0",
+    "openai>=2.0.0",
+    "pydantic==2.8.0",
+    "pydantic-settings==2.3.0",
+    "rich>=13.7.0",
+    "pyautogui==0.9.54",
+    "pillow==10.4.0",
+    "playwright==1.45.0",
+    "python-dotenv==1.0.0",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=3.0.0",
+    "mss>=10.2.0",
+    "psutil>=6.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["captaina*", "rag*"]
+
+[project.scripts]
+captaina = "captaina.cli:app"

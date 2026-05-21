@@ -1,0 +1,16 @@
+.env
+!.env.example
+CLAUDE.md
+prompts/*
+models/*
+!models/README.md
+logs/*
+memory/*
+llama.cpp/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+captaina.egg-info/
+tools/
+README_ch.md
